@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>grading</title>
+</head>
+<body>
+    <h1>JAVASCRIPT FOR GRADING </h1>
+    <h2>View the console</h2>
+
+    <script>
+        let score = prompt('Enter your score (0-100):');     // Global variable
+        score = Number(score); // Convert input to a number
+
+
+
+
+
+       function gradeMyScore(score) {
+
+            if (score >= 90){
+                return 'A';
+            } else if (score >= 80) {
+                return 'B';
+            } else if (score >= 70) {
+                return 'C';
+            } else if (score >= 60) {
+                return 'D';
+            } else {
+                return 'F';
+            }
+
+
+       }    
+
+        console.log('Grading with function is awesome!');
+         let myGrade = gradeMyScore(score);
+            console.log('My grade is ' + myGrade);
+
+
+
+
+
+
+    </script>
+</body>
+</html>
